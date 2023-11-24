@@ -3,7 +3,11 @@
 - [ ] Update BE and FE lib.
 
 # ## **BE**
-## User
+## Base Models
+- [ ] Add models drinks
+- [ ] Add models ingredients
+- [ ] Add models storage
+- [ ] Add models orders
 
 # ## **FE** 
 - [X] Add support for translations
