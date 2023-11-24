@@ -6,5 +6,5 @@
 
 
 # ## **FE** 
-- [ ] Add support for translations
+- [X] Add support for translations
 
