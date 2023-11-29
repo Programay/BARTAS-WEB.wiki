@@ -1,6 +1,6 @@
 # ## **Maintenance**
 - [ ] Replace black with [ruff](https://github.com/astral-sh/ruff)
-- [ ] Update BE and FE lib.
+- [X] Update BE and FE lib.
 
 # ## **BE**
 ## Base Models
