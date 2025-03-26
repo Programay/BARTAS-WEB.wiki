@@ -1,5 +1,5 @@
 # ## **Maintenance**
-- [ ] Create simple CI/CD pipeline
+- [ ] Create simple CI/CD pipeline (ruff, test, build, mypy)
 - [X] Introduce Uv
 - [X] Replace black with [ruff](https://github.com/astral-sh/ruff)
 - [X] Update BE and FE lib.
