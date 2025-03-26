@@ -1,5 +1,7 @@
 # ## **Maintenance**
-- [ ] Replace black with [ruff](https://github.com/astral-sh/ruff)
+- [ ] Create simple CI/CD pipeline
+- [X] Introduce Uv
+- [X] Replace black with [ruff](https://github.com/astral-sh/ruff)
 - [X] Update BE and FE lib.
 
 # ## **BE**
